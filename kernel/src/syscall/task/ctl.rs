@@ -96,6 +96,9 @@ pub fn sys_prctl(
     debug!("sys_prctl <= option: {option}, args: {arg2}, {arg3}, {arg4}, {arg5}");
 
     match option {
+        1 => {
+            error!("option: 1");
+        }
         PR_SET_NAME => {
             let s = vm_load_string(arg2 as *const c_char)?;
             current().set_name(&s);

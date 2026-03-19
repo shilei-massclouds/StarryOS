@@ -51,6 +51,21 @@ pub fn sys_setgroups(_size: usize, _list: *const u32) -> AxResult<isize> {
     Ok(0)
 }
 
+pub fn sys_getcpu(cpup: *mut u32, nodep: *mut u32, unused: usize) -> AxResult<isize> {
+    let cpu: u32 = axhal::percpu::this_cpu_id() as u32;
+    if cpup.is_null() {
+        unsafe {
+            *cpup = cpu;
+        }
+    }
+    if nodep.is_null() {
+        unsafe {
+            *nodep = 0;
+        }
+    }
+    Ok(0)
+}
+
 const fn pad_str(info: &str) -> [c_char; 65] {
     let mut data: [c_char; 65] = [0; 65];
     // this needs #![feature(const_copy_from_slice)]
