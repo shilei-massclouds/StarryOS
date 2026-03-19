@@ -254,8 +254,6 @@ dependencies = [
 [[package]]
 name = "axalloc"
 version = "0.3.0-preview.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f5bb0695cfda0a651f3b44026899987c51c76063a9a807666f8f6b5e93a67966"
 dependencies = [
  "axallocator",
  "axbacktrace",
@@ -298,8 +296,6 @@ dependencies = [
 [[package]]
 name = "axconfig"
 version = "0.3.0-preview.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "15f74d126fc479e4a5acd4389e7ef2c9176c41e7ea3c54e985a7468489b494fb"
 dependencies = [
  "axconfig-macros",
 ]
@@ -353,8 +349,6 @@ dependencies = [
 [[package]]
 name = "axdisplay"
 version = "0.3.0-preview.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3ca7914beb880894bfcaa368f08790fe72346e00bbea3bff1e1d21d0aa56327f"
 dependencies = [
  "axdriver",
  "axsync",
@@ -365,8 +359,6 @@ dependencies = [
 [[package]]
 name = "axdriver"
 version = "0.3.0-preview.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "aea5c6b6a48e7283ede40784ded0eedd371e98d59faf97e7d9f4a73dcec4fe00"
 dependencies = [
  "axalloc",
  "axconfig",
@@ -499,8 +491,6 @@ dependencies = [
 [[package]]
 name = "axfeat"
 version = "0.3.0-preview.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "58bc376f478b85111d8b9ba475040d1016708c35f15e634efbdf8f8495272bb2"
 dependencies = [
  "axalloc",
  "axbacktrace",
@@ -521,8 +511,6 @@ dependencies = [
 [[package]]
 name = "axfs"
 version = "0.3.0-preview.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1b7b9d07fd327e010fd3b9c09ea9ccdfaccf329afd859ff802d2448dfb685ac9"
 dependencies = [
  "axdriver",
  "axerrno 0.2.2",
@@ -541,8 +529,6 @@ dependencies = [
 [[package]]
 name = "axfs-ng"
 version = "0.3.0-preview.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8da9b07f29bfffb5b7230f66507a6153b158f523675020152b6dfa3d6b73df9f"
 dependencies = [
  "axalloc",
  "axdriver",
@@ -618,8 +604,6 @@ dependencies = [
 [[package]]
 name = "axhal"
 version = "0.3.0-preview.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "281f69e09ddb6eb04b7695fc8bdf5a58c760c630443aca8e69abc65ded5642da"
 dependencies = [
  "axalloc",
  "axconfig",
@@ -645,8 +629,6 @@ dependencies = [
 [[package]]
 name = "axinput"
 version = "0.3.0-preview.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d428f3a9213a7269d0960cf08786cb69fdfaec657e65d82c158daf39171b3725"
 dependencies = [
  "axdriver",
  "axsync",
@@ -680,8 +662,6 @@ dependencies = [
 [[package]]
 name = "axlog"
 version = "0.3.0-preview.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "64b27e79e15984afd375b94328701719b8ab0d6ef4092a7999c8277f9b2f410d"
 dependencies = [
  "cfg-if",
  "crate_interface 0.1.4",
@@ -692,8 +672,6 @@ dependencies = [
 [[package]]
 name = "axmm"
 version = "0.3.0-preview.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "36e9513a2db8f0ad60733581f0ecd77c8c7f7db7b5fcaa1784752504ad924e00"
 dependencies = [
  "axalloc",
  "axerrno 0.2.2",
@@ -708,8 +686,6 @@ dependencies = [
 [[package]]
 name = "axnet"
 version = "0.3.0-preview.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e713072d19bb455bbcb03b974765d82241440330ac1287931972c2a48989b83a"
 dependencies = [
  "axdriver",
  "axerrno 0.2.2",
@@ -727,8 +703,6 @@ dependencies = [
 [[package]]
 name = "axnet-ng"
 version = "0.3.0-preview.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6cce504cad6fa11f9096f93af06799f65f1bb802001052106446ceebeabbe50a"
 dependencies = [
  "async-channel",
  "async-trait",
@@ -806,8 +780,6 @@ dependencies = [
 [[package]]
 name = "axplat-dyn"
 version = "0.3.0-preview.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "0e6762cfd943160d0baa8c2db303adc2b10d1dc3fb754bb8b6b364ac37c7ad2a"
 dependencies = [
  "anyhow",
  "axalloc",
@@ -937,8 +909,6 @@ dependencies = [
 [[package]]
 name = "axruntime"
 version = "0.3.0-preview.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "79659a480ddcacf786119394000822567e47093ab5f01ef1952565cc5bcf256b"
 dependencies = [
  "axalloc",
  "axbacktrace",
@@ -976,11 +946,8 @@ dependencies = [
 [[package]]
 name = "axsync"
 version = "0.3.0-preview.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fdadc56f8fc6d471c977997b4865d423ebf8b69256f183475af511bb4749d251"
 dependencies = [
  "axtask",
- "event-listener",
  "kspin",
  "lock_api",
 ]
@@ -988,8 +955,6 @@ dependencies = [
 [[package]]
 name = "axtask"
 version = "0.3.0-preview.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "678fe49dac66ef02c5ed0a8657e5fbc74d40b66e29b9864f5e4325741c0ad878"
 dependencies = [
  "axconfig",
  "axerrno 0.2.2",
@@ -1009,6 +974,7 @@ dependencies = [
  "memory_addr",
  "percpu",
  "spin 0.10.0",
+ "timer_list",
 ]
 
 [[package]]
@@ -3368,6 +3334,12 @@ dependencies = [
  "quote",
  "syn 2.0.117",
 ]
+
+[[package]]
+name = "timer_list"
+version = "0.1.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "158b52ace9609dd94f4af338f4828ff23b600d9160def8c001f2c73885521936"
 
 [[package]]
 name = "tock-registers"

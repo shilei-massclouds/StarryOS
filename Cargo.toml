@@ -84,3 +84,20 @@ optional = true
 [package.metadata.vendor-filter]
 platforms = ["riscv64gc-unknown-none-elf", "loongarch64-unknown-none-softfloat"]
 all-features = true
+
+[patch.crates-io]
+axfeat = { path = "../org_arceos/api/axfeat" }
+
+axalloc = { path = "../org_arceos/modules/axalloc" }
+axconfig = { path = "../org_arceos/modules/axconfig" }
+axdisplay = { path = "../org_arceos/modules/axdisplay" }
+axdriver = { path = "../org_arceos/modules/axdriver" }
+axfs = { path = "../org_arceos/modules/axfs-ng", package = "axfs-ng" }
+axhal = { path = "../org_arceos/modules/axhal" }
+axinput = { path = "../org_arceos/modules/axinput" }
+axlog = { path = "../org_arceos/modules/axlog" }
+axmm = { path = "../org_arceos/modules/axmm" }
+axnet = { path = "../org_arceos/modules/axnet-ng", package = "axnet-ng" }
+axruntime = { path = "../org_arceos/modules/axruntime" }
+axsync = { path = "../org_arceos/modules/axsync" }
+axtask = { path = "../org_arceos/modules/axtask" }
